@@ -49,7 +49,6 @@ nothing anywhere. (The website version counts visits with Google Analytics; the 
 
 - [Niche Library](https://notzeroyet.com/niche-library/): free niche ideas for print on demand.
 - [TypePress](https://notzeroyet.com/typepress/): turn phrases into print ready designs in bulk.
-- [Listing Collector for Etsy](https://github.com/notzeroyet/listing-collector-for-etsy): a Chrome extension that saves Etsy listings into research lists.
 - [Etsy profit calculator](https://notzeroyet.com/etsy-print-on-demand-profit-calculator/): free on notzeroyet.com.
 
 ## A Community Worth Knowing
